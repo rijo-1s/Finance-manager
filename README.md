@@ -1,6 +1,7 @@
 # Finance Manager - Django Web App
 
-**Live Site:** [https://web-production-b68bc.up.railway.app](https://web-production-b68bc.up.railway.app)
+**Live Site:** [https://finance-manager-8hav.onrender.com](https://finance-manager-8hav.onrender.com)
+               [https://web-production-b68bc.up.railway.app](https://web-production-b68bc.up.railway.app)
 
 ---
 
@@ -69,6 +70,7 @@ Users can register, log in, add transactions, view summaries, and export transac
 
 ## ⚡ Deployment
 
+- Render (recommended) – Docker + Gunicorn
 - Railway (uses Gunicorn and a Dockerfile)
 - Static files handled by Whitenoise
 
