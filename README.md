@@ -39,7 +39,7 @@ Users can register, log in, add transactions, view summaries, and export transac
 
 1. **Clone this repo:**
    ```bash
-   git clone https://github.com/rijo7/Finance-manager.git
+   git clone https://github.com/rijo-1s/Finance-manager.git
    ```
 2. **Create virtual environment and activate it**
 
